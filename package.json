@@ -1,0 +1,20 @@
+{
+  "name": "mcpsprint-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Model Context Protocol (MCP) JSON-RPC 2.0 multi-tool server, deterministic benchmark runner, and browser agent workbench built for Speed Demon II ($2k) & DeveloperWeek 2027 ($13k).",
+  "scripts": {
+    "start": "node src/mcp-server.mjs",
+    "test": "node --test test/mcpsprint.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "json-rpc",
+    "ai-agents",
+    "speed-demon",
+    "developerweek"
+  ],
+  "author": "Ethan Sawyer",
+  "license": "MIT"
+}
