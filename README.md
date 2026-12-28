@@ -1,4 +1,6 @@
 # MCPSprint — Zero-Dependency MCP JSON-RPC 2.0 Agent Tool Engine
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ethansawyerpgh-collab-mcpsprint-agent-67918896/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ethansawyerpgh-collab-mcpsprint-agent-67918896)
+
 
 **Live Interactive Console & Benchmark Harness:** https://ethansawyerpgh-collab.github.io/mcpsprint-agent/
 
