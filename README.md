@@ -18,5 +18,10 @@ node --test test/mcpsprint.test.mjs
 node src/mcp-server.mjs
 ```
 
+## Ready-to-Install Agent Skill & Starter Kit
+- **Free Agensi Agent Skill (Claude Code / Cursor / Codex):** https://www.agensi.io/skills/mcpsprint-deterministic-ops
+- **Polar.sh Commercial Starter & Benchmark Kit:** https://buy.polar.sh/polar_cl_omCX30Xmk1beDA8qrXKe8nnvbF4RJN3N3filR32Q0Fu
+- **All Ethan Sawyer Skills & Tools:** https://www.agensi.io/creators/ethan-sawyer · https://ethansawyerpgh-collab.github.io/sawyer-digital-tools/
+
 ## License
 MIT
